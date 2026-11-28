@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.gesture-venv/
+.env
+.env.*
+hand_landmarker.task
+hand_landmarker.task.*
+photos/*
+!photos/README.md
+music/*
+!music/README.md
